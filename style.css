@@ -1,0 +1,299 @@
+/*
+Theme Name: PDean
+Author: Mauricio Palacios y Gabriel Gonzalez
+Author URI: http://www.hostinger.com/tutorials
+Description: Tema wordpress becas martires
+Version: 1.0
+License: GNU General Public License v3 or later
+License URI: http://www.gnu.org/licenses/gpl-3.0.html
+*/
+  .logo-image{
+      width: 10rem;
+      padding: 200rem;
+  }
+  .navbar{
+    padding: 0;
+    margin:0;
+  }
+  #navbar {
+    background-color: white;
+    padding-top: 2%;
+  }
+  #founder{
+    background-color: #070833;
+    display: flex;
+    flex-direction: row;
+  }
+
+  .founder-photo{
+    max-width: 25rem;
+    margin: 5rem;
+  }
+
+  .founder-text{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-evenly;
+    margin-right: 2rem;
+    color: #f2f2f2;
+  }
+
+  .news-container, .boletin-container{
+    display: flex;
+    flex-direction: column;
+    margin: 5% 0%;
+  }
+
+  header{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .logo-img{
+    max-width: 10rem;
+  }
+
+  #news{
+    background-color: #fcee21;
+    width: 100%;
+  }
+
+  #boletin{
+    background-color: #070833;
+  }
+
+  .news-container, .boletin-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .news-img, .boletin-img{
+    margin: auto 4%;
+
+  }
+
+  .news-title{
+    background-color: #070833;
+    color: #f2f2f2;
+    border-radius: 10px;
+    text-align: center;
+    margin: 5% 0%;
+    padding: 5% 10%;
+    width: 150%;
+  }
+
+  .boletin-title{
+    width: 150%;
+    background-color: yellow;
+    color: #070833;
+    border-radius: 10px;
+    text-align: center;
+    margin: 5% 0%;
+    padding: 5% 10%;
+  }
+
+  .community-img{
+    border-radius: 50%;
+    max-width: 10rem;
+    margin: auto;
+    margin-bottom: 5%;
+
+  }
+
+  .gallery-wrapper{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+    grid-auto-rows: minmax(100px, auto);
+  }
+
+    #photo-gallery{
+      text-align: center;
+      margin:auto;
+    }
+    #video-gallery{
+      text-align: center;
+      margin:auto;
+    }
+
+  .one {
+    grid-column: 1 / 2;
+    grid-row: 1;
+  }
+  .two {
+    grid-column: 2 / 3;
+    grid-row: 1;
+  }
+  .three {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .four {
+    grid-column: 1/2;
+    grid-row: 2;
+  }
+  .five {
+    grid-column: 2/3;
+    grid-row: 2;
+  }
+  .six {
+    grid-column: 3;
+    grid-row: 2;
+  }
+  
+  .community-art{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    margin: 5%;
+  }
+
+  .community-container{
+    display: flex;
+    flex-direction: row;
+    justify-content:center ;
+    text-align: center;
+  }
+
+  h1{
+    text-align: center;
+  } 
+  
+  .news-wrapper, .boletin-wrapper{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-left: 0%;
+    padding-left: 0%;
+  }
+
+  #phrase{
+    background-color: #070833;
+    width: 100%;
+  }
+
+  #community, #memoria, #martires, #fraseDean{
+    background-color: #f2f2f2;
+  }
+
+  .titulo{
+    text-align: center;
+    text-transform:uppercase;
+  }
+
+  .historia{
+    text-align: center;
+  }
+
+  #dean, #becarios, .contacts{
+    background-color: #070833;
+  }
+
+  .text-wrapper, .cifras, #fraseDean{
+    display: flex;
+    flex-direction: row;
+  }
+
+  .tituloY{
+    color: yellow;
+  }
+  .textW{
+    color: white;
+    text-align: justify;
+  }
+
+  .wrapperM{
+    display: flex;
+    flex-direction: row;
+  }
+
+  .reseña{
+    display: flex;
+    flex-direction: column;
+    padding: 3%;
+    text-align: center;
+  }
+
+  .reseñaT, #martiresT, .voluntarios{
+    background-color: white;
+  }
+
+  #martiresT{
+    padding: 3%;
+    box-shadow: 0.01em 0.01em 0.4em 0.01em black;
+  }
+
+  .textB, .tituloB{
+    color: white;
+    text-align: center;
+    padding-top: 1%;
+  }
+
+  .cifras{
+    justify-content: space-around;
+  }
+
+  .detail{
+    text-align: center;
+    color: white;
+  }
+
+  .textE{
+    text-align: center;
+    margin-right: 3%;
+    margin-left: 3%;
+  }
+
+  .becario{
+    border-radius: 50%;
+  }
+.textJ{
+  text-align: justify;
+  padding-right: 2%;
+}
+
+.msj{
+  height: 70%;
+  max-width: 100%;
+}
+
+.btnE{
+  background-color: yellow;
+  color: #070833;
+  width: 15%;
+  margin-left: 8%;
+  height: 12%;
+  border: none;
+  font-weight: bolder;
+}
+
+form{
+  padding-bottom: 2%;
+  flex-wrap: wrap;
+}
+
+footer{
+  background-color: #070833;
+  display: flex;
+  flex-direction: row;
+  color: white;
+  justify-content: space-between;
+  padding: 1% 15% 2% 5%;
+}
+
+.icons{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.fab{
+  font-size: 40px;
+  padding-right: 20%;
+  color: #f2f2f2;
+}
